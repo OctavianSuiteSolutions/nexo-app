@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nexo, el escritorio de tu agente</title>
+    <meta
+      name="description"
+      content="Nexo es una app para Mac y Windows donde ves y hablas con tu Dot de ChatGPT: lo que hace, tus proyectos y lo que te ha preparado para hoy."
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0d1238" />
+    <meta property="og:title" content="Nexo, el escritorio de tu agente" />
+    <meta
+      property="og:description"
+      content="Una app para Mac y Windows donde ves y hablas con tu agente personal."
+    />
+    <meta property="og:image" content="img/escritorio.jpg" />
+    <link rel="icon" href="img/icono.png" />
+    <link rel="stylesheet" href="estilos.css" />
+    <script src="descarga.js" defer></script>
+  </head>
+  <body>
+    <a class="saltar" href="#principal">Ir al contenido</a>
+    <div class="cielo" aria-hidden="true">
+      <div class="aurora"></div>
+      <div class="estrellas"></div>
+    </div>
+
+    <header class="barra">
+      <a class="marca" href="./" aria-label="Nexo, inicio">
+        <img src="img/icono.png" alt="" width="28" height="28" />
+        <span>Nexo</span>
+      </a>
+      <nav aria-label="Secciones">
+        <a href="#que-hace">Qué hace</a>
+        <a href="#instalar">Instalar</a>
+        <a href="#requisitos">Requisitos</a>
+      </nav>
+    </header>
+
+    <main id="principal">
+      <section class="portada" aria-labelledby="titulo">
+        <div class="orbe" aria-hidden="true"><span class="brillo"></span></div>
+
+        <h1 id="titulo">
+          Tu agente,<br />
+          en tu escritorio
+        </h1>
+        <p class="entrada">
+          Nexo es una app para Mac y Windows donde ves y hablas con tu Dot de ChatGPT: lo que está
+          haciendo, tus proyectos y lo que te ha preparado para hoy.
+        </p>
+
+        <div class="descarga" data-descarga>
+          <a class="boton" data-boton href="#instalar">
+            <span class="boton-texto" data-boton-texto>Descargar Nexo</span>
+            <span class="boton-detalle" data-boton-detalle>Para Mac y Windows</span>
+          </a>
+          <p class="otras" data-otras>
+            También para
+            <a data-enlace="mac-arm64" href="#instalar">Mac con Apple Silicon</a>,
+            <a data-enlace="mac-x64" href="#instalar">Mac con Intel</a> y
+            <a data-enlace="win-x64" href="#instalar">Windows</a>.
+          </p>
+          <p class="nota" data-nota>Gratis. Versión <span data-version>0.1.0</span>.</p>
+          <p class="nota aviso-movil" data-movil hidden>
+            Nexo es para ordenador. Abre esta página en tu Mac o en tu PC para descargarla.
+          </p>
+        </div>
+
+        <figure class="captura">
+          <img
+            src="img/escritorio.jpg"
+            width="1800"
+            height="1125"
+            alt="El escritorio de Nexo: un saludo, el tiempo, la agenda del día, el briefing, la actividad del agente y los proyectos, con el orbe de la conversación en el centro del Dock."
+          />
+        </figure>
+      </section>
+
+      <section id="que-hace" class="seccion" aria-labelledby="que-hace-titulo">
+        <h2 id="que-hace-titulo">Qué hace</h2>
+        <p class="seccion-entrada">
+          Tu agente sigue siendo el mismo que usas en el móvil. Nexo le da un sitio en tu ordenador.
+        </p>
+        <dl class="funciones">
+          <div>
+            <dt>Tu día de un vistazo</dt>
+            <dd>
+              El saludo, el tiempo de tu ciudad, tu agenda y el briefing del día, con widgets que
+              crea tu propio agente: cifras, listas, gráficos y cuentas atrás.
+            </dd>
+          </div>
+          <div>
+            <dt>La misma conversación</dt>
+            <dd>
+              Hablas con tu Dot por escrito o en voz alta, en la misma conversación que tienes en el
+              móvil. El dictado se transcribe en tu ordenador.
+            </dd>
+          </div>
+          <div>
+            <dt>Proyectos con sus entregables</dt>
+            <dd>
+              Cada encargo tiene su carpeta y se ve lo que entrega: PDF, imágenes, páginas web,
+              documentos, tablas, audio y vídeo.
+            </dd>
+          </div>
+          <div>
+            <dt>Lo que hace por su cuenta</dt>
+            <dd>
+              En la Agenda ves quién trabaja ahora, las tareas que hace solo a una hora y el tiempo
+              que ha dedicado a cada proyecto.
+            </dd>
+          </div>
+          <div>
+            <dt>Te pide permiso</dt>
+            <dd>
+              Si tu agente necesita tu permiso, te lo pide en la app. Si termina algo y no estás
+              mirando, te avisa.
+            </dd>
+          </div>
+          <div>
+            <dt>Con cara propia</dt>
+            <dd>
+              Tu agente y sus ayudantes tienen su figura, una bola con ojos que cambia de cara según
+              lo que hacen. La diseñas tú.
+            </dd>
+          </div>
+        </dl>
+        <p class="tambien">
+          Funciona con tu Dot de ChatGPT, y también con Hermes, OpenClaw y Codex.
+        </p>
+      </section>
+
+      <section id="instalar" class="seccion" aria-labelledby="instalar-titulo">
+        <h2 id="instalar-titulo">Cómo instalarla</h2>
+        <p class="seccion-entrada">
+          Esta primera versión aún no está firmada por Apple ni por Microsoft, así que la primera
+          vez tu ordenador te pedirá confirmación. Son dos pasos y solo hay que hacerlo una vez.
+        </p>
+
+        <div class="pestanas" role="tablist" aria-label="Sistema">
+          <button
+            role="tab"
+            id="pestana-mac"
+            aria-controls="pasos-mac"
+            aria-selected="true"
+            data-pestana="mac"
+          >
+            Mac
+          </button>
+          <button
+            role="tab"
+            id="pestana-win"
+            aria-controls="pasos-win"
+            aria-selected="false"
+            tabindex="-1"
+            data-pestana="win"
+          >
+            Windows
+          </button>
+        </div>
+
+        <div
+          class="pasos"
+          id="pasos-mac"
+          role="tabpanel"
+          aria-labelledby="pestana-mac"
+          data-panel="mac"
+        >
+          <ol>
+            <li>
+              <strong>Abre el archivo .dmg</strong> que has descargado y arrastra Nexo a la carpeta
+              Aplicaciones. Ábrela siempre desde ahí, no desde el .dmg.
+            </li>
+            <li>
+              <strong>Abre Nexo.</strong> La primera vez, macOS dice que no puede comprobar quién la
+              ha hecho. Pulsa «Hecho».
+            </li>
+            <li>
+              <strong>Ve a Ajustes del Sistema › Privacidad y seguridad.</strong> Baja hasta
+              Seguridad, pulsa «Abrir igualmente» junto a Nexo y escribe tu contraseña. En macOS 13
+              y 14 también vale hacer Ctrl+clic en Nexo y elegir Abrir.
+            </li>
+            <li><strong>Inicia sesión con tu cuenta de OpenAI</strong> y aparecerá tu Dot.</li>
+          </ol>
+          <p class="descarga-panel">
+            <a class="boton boton-secundario" data-enlace="mac-arm64" href="#"
+              >Descargar para Mac con Apple Silicon</a
+            >
+            <a class="enlace" data-enlace="mac-x64" href="#">Para Mac con Intel</a>
+          </p>
+          <p class="pista">
+            ¿No sabes cuál es tu Mac? Menú Apple › Acerca de este Mac. Si pone «Chip Apple M…», es
+            Apple Silicon; si pone «Procesador Intel», es Intel.
+          </p>
+        </div>
+
+        <div
+          class="pasos"
+          id="pasos-win"
+          role="tabpanel"
+          aria-labelledby="pestana-win"
+          data-panel="win"
+          hidden
+        >
+          <ol>
+            <li>
+              <strong>Abre el instalador</strong> que has descargado. Si tu navegador dice que no se
+              descarga a menudo, elige conservarlo.
+            </li>
+            <li>
+              <strong>Si sale «Windows protegió su PC»,</strong> pulsa «Más información» y después
+              «Ejecutar de todas formas».
+            </li>
+            <li>
+              <strong>Nexo se instala y se abre solo.</strong> Tendrás un acceso directo en el
+              escritorio y en el menú Inicio.
+            </li>
+            <li><strong>Inicia sesión con tu cuenta de OpenAI</strong> y aparecerá tu Dot.</li>
+          </ol>
+          <p class="descarga-panel">
+            <a class="boton boton-secundario" data-enlace="win-x64" href="#"
+              >Descargar para Windows</a
+            >
+          </p>
+          <p class="pista">
+            Si tu Windows 11 tiene activado Control inteligente de aplicaciones, no te dejará
+            abrirla hasta que esté firmada. Lo ves en Seguridad de Windows › Control de aplicaciones
+            y del explorador.
+          </p>
+          <p class="pista">
+            Para desinstalarla: Configuración › Aplicaciones › Nexo › Desinstalar.
+          </p>
+        </div>
+      </section>
+
+      <section id="requisitos" class="seccion" aria-labelledby="requisitos-titulo">
+        <h2 id="requisitos-titulo">Requisitos</h2>
+        <ul class="requisitos">
+          <li>macOS 13 o posterior, con Apple Silicon o Intel.</li>
+          <li>Windows 10 u 11 de 64 bits.</li>
+          <li>8 GB de memoria y una pantalla de 1280×720 o más.</li>
+          <li>Tu cuenta de ChatGPT, para conectar tu Dot, y conexión a internet.</li>
+        </ul>
+        <p class="pista">
+          En equipos justos Nexo se adapta solo: quita el cristal y el fondo animado para ir ligera.
+        </p>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <p>
+        Nexo es un proyecto independiente y no está afiliado a OpenAI. ChatGPT es una marca de
+        OpenAI.
+      </p>
+      <details class="sumas" data-sumas hidden>
+        <summary>Comprobar la descarga</summary>
+        <p>Huellas SHA-256 de los archivos de la versión <span data-version>0.1.0</span>:</p>
+        <dl data-lista-sumas></dl>
+      </details>
+    </footer>
+  </body>
+</html>

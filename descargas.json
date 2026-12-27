@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "pagina": "https://github.com/OctavianSuiteSolutions/nexo-app/releases",
+  "archivos": {
+    "mac-arm64": {
+      "nombre": "Nexo-0.1.0-arm64.dmg",
+      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/download/v0.1.0/Nexo-0.1.0-arm64.dmg",
+      "bytes": 131499382,
+      "sha256": "57bcd0898a12e0fed1b3074ae7464a2cc91664170e5828cd9a92eb8f4bbc1baf"
+    },
+    "mac-x64": {
+      "nombre": "Nexo-0.1.0-x64.dmg",
+      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/download/v0.1.0/Nexo-0.1.0-x64.dmg",
+      "bytes": 138737863,
+      "sha256": "140c4d318a0ef8c7d70ae721da38a22dd3ea3860ff5da843205269a4d050d853"
+    },
+    "win-x64": {
+      "nombre": "Nexo-0.1.0-setup-x64.exe",
+      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/download/v0.1.0/Nexo-0.1.0-setup-x64.exe",
+      "bytes": 127962118,
+      "sha256": "f6b5e652a50227c34ab7d7be3876606d830d89eca8718b1aaf0202d7351fe51d"
+    }
+  }
+}
