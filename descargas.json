@@ -1,24 +1,24 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "pagina": "https://github.com/OctavianSuiteSolutions/nexo-app/releases",
   "archivos": {
     "mac-arm64": {
-      "nombre": "Nexo-0.1.0-arm64.dmg",
-      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/download/v0.1.0/Nexo-0.1.0-arm64.dmg",
-      "bytes": 131499382,
-      "sha256": "57bcd0898a12e0fed1b3074ae7464a2cc91664170e5828cd9a92eb8f4bbc1baf"
+      "nombre": "Nexo-mac-arm64.dmg",
+      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/latest/download/Nexo-mac-arm64.dmg",
+      "bytes": 130850513,
+      "sha256": "9d7f5ae8b377ab11348a8d846d05b5b79b9273de663f34ed9ff72fa57f5ed971"
     },
     "mac-x64": {
-      "nombre": "Nexo-0.1.0-x64.dmg",
-      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/download/v0.1.0/Nexo-0.1.0-x64.dmg",
-      "bytes": 138737863,
-      "sha256": "140c4d318a0ef8c7d70ae721da38a22dd3ea3860ff5da843205269a4d050d853"
+      "nombre": "Nexo-mac-intel.dmg",
+      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/latest/download/Nexo-mac-intel.dmg",
+      "bytes": 138114189,
+      "sha256": "d1ed2429664cdeefc17f32ebceb26305c345d79c52682c51ba46e9be6731095f"
     },
     "win-x64": {
-      "nombre": "Nexo-0.1.0-setup-x64.exe",
-      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/download/v0.1.0/Nexo-0.1.0-setup-x64.exe",
-      "bytes": 127962118,
-      "sha256": "f6b5e652a50227c34ab7d7be3876606d830d89eca8718b1aaf0202d7351fe51d"
+      "nombre": "Nexo-windows-x64-setup.exe",
+      "url": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/latest/download/Nexo-windows-x64-setup.exe",
+      "bytes": 127047185,
+      "sha256": "9d92921f74ecf6d1d664b7735ef6d0efcffca32f78608b59fcf071f9198257e9"
     }
   }
 }

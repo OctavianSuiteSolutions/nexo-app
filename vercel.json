@@ -1,0 +1,30 @@
+{
+  "redirects": [
+    {
+      "source": "/mac",
+      "destination": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/latest/download/Nexo-mac-arm64.dmg",
+      "permanent": false
+    },
+    {
+      "source": "/mac-intel",
+      "destination": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/latest/download/Nexo-mac-intel.dmg",
+      "permanent": false
+    },
+    {
+      "source": "/windows",
+      "destination": "https://github.com/OctavianSuiteSolutions/nexo-app/releases/latest/download/Nexo-windows-x64-setup.exe",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/descargas.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}
