@@ -23,6 +23,17 @@ Enlaces directos a la última versión:
 
 Cada versión trae la suma SHA-256 de sus instaladores en la página de descarga, para quien quiera comprobarlos.
 
+## Actualizaciones
+
+Desde la 0.2.1, Nexo mira si hay una versión nueva al abrirse y cada pocas horas, y lo avisa en la barra de arriba.
+Nunca se reinicia sola.
+
+- **Mac:** pulsa «Actualizar». Nexo descarga la nueva y se reinicia en ella.
+- **Windows:** pulsa «Descargar» para bajar el instalador nuevo desde esta página. Hasta que el instalador esté
+  firmado, la app no instala nada por su cuenta.
+
+Si tienes la 0.2.0 o una anterior, descarga la última versión una vez; a partir de ahí, Nexo te avisa.
+
 ## Requisitos
 
 - macOS 13 o posterior (Apple Silicon o Intel), o Windows 10 u 11 de 64 bits.
